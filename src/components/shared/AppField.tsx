@@ -8,8 +8,9 @@ import {
 } from '@/components/ui/field'
 
 interface AppFieldProps {
-  label?: string
-  description?: string
+  label?: ReactNode
+  labelHtmlFor?: string
+  description?: ReactNode
   error?: string | { message: string }[]
   orientation?: 'vertical' | 'horizontal'
   className?: string
@@ -18,6 +19,7 @@ interface AppFieldProps {
 
 function AppField({
   label,
+  labelHtmlFor,
   description,
   error,
   orientation = 'vertical',
@@ -28,7 +30,7 @@ function AppField({
 
   return (
     <Field orientation={orientation} className={className}>
-      {label && <FieldLabel>{label}</FieldLabel>}
+      {label && <FieldLabel htmlFor={labelHtmlFor}>{label}</FieldLabel>}
       <FieldContent>
         {children}
         {description && <FieldDescription>{description}</FieldDescription>}
