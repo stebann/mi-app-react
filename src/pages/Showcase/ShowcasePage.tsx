@@ -1,8 +1,10 @@
+import { AppAvatarShowcase } from './components/AppAvatarShowcase'
 import { AppButtonShowcase } from './components/AppButtonShowcase'
 import type { ReactNode } from 'react'
 
 const sections: { title: string; component: ReactNode }[] = [
   { title: 'AppButton', component: <AppButtonShowcase /> },
+  { title: 'AppAvatar', component: <AppAvatarShowcase /> },
 ]
 
 function ShowcasePage() {
