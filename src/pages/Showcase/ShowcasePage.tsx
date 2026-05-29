@@ -2,6 +2,8 @@ import { AppAccordionShowcase } from './components/AppAccordionShowcase'
 import { AppAvatarShowcase } from './components/AppAvatarShowcase'
 import { AppButtonShowcase } from './components/AppButtonShowcase'
 import { AppCheckboxShowcase } from './components/AppCheckboxShowcase'
+import { AppFieldShowcase } from './components/AppFieldShowcase'
+import { AppInputShowcase } from './components/AppInputShowcase'
 import type { ReactNode } from 'react'
 
 const sections: { title: string; component: ReactNode }[] = [
@@ -9,6 +11,8 @@ const sections: { title: string; component: ReactNode }[] = [
   { title: 'AppAvatar', component: <AppAvatarShowcase /> },
   { title: 'AppCheckbox', component: <AppCheckboxShowcase /> },
   { title: 'AppAccordion', component: <AppAccordionShowcase /> },
+  { title: 'AppInput', component: <AppInputShowcase /> },
+  { title: 'AppField', component: <AppFieldShowcase /> },
 ]
 
 function ShowcasePage() {
