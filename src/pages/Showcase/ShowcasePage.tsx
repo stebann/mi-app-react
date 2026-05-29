@@ -1,10 +1,14 @@
+import { AppAccordionShowcase } from './components/AppAccordionShowcase'
 import { AppAvatarShowcase } from './components/AppAvatarShowcase'
 import { AppButtonShowcase } from './components/AppButtonShowcase'
+import { AppCheckboxShowcase } from './components/AppCheckboxShowcase'
 import type { ReactNode } from 'react'
 
 const sections: { title: string; component: ReactNode }[] = [
   { title: 'AppButton', component: <AppButtonShowcase /> },
   { title: 'AppAvatar', component: <AppAvatarShowcase /> },
+  { title: 'AppCheckbox', component: <AppCheckboxShowcase /> },
+  { title: 'AppAccordion', component: <AppAccordionShowcase /> },
 ]
 
 function ShowcasePage() {
