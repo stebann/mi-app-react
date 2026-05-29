@@ -1,6 +1,8 @@
 # mi-app-react
 
-Vite + React 19 + TypeScript (~6.0) SPA. Scaffolded from the default Vite template.
+Learning project — built with production-grade architecture and best practices as if it were a large app.
+
+Vite + React 19 + TypeScript (~6.0) SPA. React Router v7 for routing.
 
 ## Commands
 
@@ -29,5 +31,13 @@ No test runner is configured.
 ## Architecture
 
 - Entry: `index.html` → `src/main.tsx` → `src/App.tsx`.
-- Single-page app, not a monorepo.
-- No routing library, no state management library installed.
+- Router: `createBrowserRouter` in `src/routes/index.tsx`, rendered via `RouterProvider` in `App.tsx`.
+- Pages live in `src/pages/<Name>/index.tsx` — one folder per view.
+- Generic/reusable components in `src/components/ui/`. Layout components in `src/components/layout/`.
+- Custom hooks in `src/hooks/`, API services in `src/services/`, utilities in `src/utils/`, shared types in `src/types/`.
+- Routes currently: `/login` (Login), `*` (NotFound). Root `/` redirects to `/login`.
+
+## Project ethos
+
+- Every feature should follow the patterns of a real production app: centralized routing, separation of concerns, reusable UI primitives, typed services.
+- Simplicity is valued, but never at the cost of scalability.
